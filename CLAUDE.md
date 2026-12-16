@@ -14,6 +14,9 @@ Read README.md first. Pushes to the default branch need the owner's go-ahead; co
   answer numbered questions with the same numbers.
 - "Run N agents" means parallel subagents on exactly the scope given (e.g. only what changed);
   report their findings checked, not guessed.
+- Big jobs (many files, every language, stress tests, broad research): first ask the owner
+  "Do you want me to use a workflow (ultracode) / deploy N agents for this?", with a rough idea
+  of the extra cost. Never start one unasked; for small jobs just do the work.
 - Keep a list of tests/reminders the owner still has to do, and remind until they confirm done.
 
 # Owner decisions: record them, and tell the owner (always)
