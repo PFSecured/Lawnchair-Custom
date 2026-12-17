@@ -18,6 +18,9 @@ Read README.md first. Pushes to the default branch need the owner's go-ahead; co
   "Do you want me to use a workflow (ultracode) / deploy N agents for this?", with a rough idea
   of the extra cost. Never start one unasked; for small jobs just do the work.
 - Keep a list of tests/reminders the owner still has to do, and remind until they confirm done.
+- Always update the tests in the same piece of work whenever behaviour, defaults, timings or
+  wording change, so the tests always match the app as it is now. Never leave a test failing
+  because it is out of date; never weaken a test to make it pass.
 
 # Owner decisions: record them, and tell the owner (always)
 
